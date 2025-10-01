@@ -1,0 +1,16 @@
+{
+  "abi": [
+    {"inputs":[{"internalType":"string","name":"ticketId","type":"string"},{"internalType":"uint8","name":"priority","type":"uint8"},{"internalType":"uint256","name":"slaMinutes","type":"uint256"}],"name":"createSLA","outputs":[],"stateMutability":"nonpayable","type":"function"},
+    {"inputs":[{"internalType":"string","name":"ticketId","type":"string"}],"name":"checkSLAViolation","outputs":[{"internalType":"bool","name":"","type":"bool"}],"stateMutability":"nonpayable","type":"function"},
+    {"inputs":[{"internalType":"string","name":"ticketId","type":"string"}],"name":"escalateTicket","outputs":[],"stateMutability":"nonpayable","type":"function"},
+    {"inputs":[{"internalType":"string","name":"ticketId","type":"string"}],"name":"getSLADetails","outputs":[{"internalType":"string","name":"","type":"string"},{"internalType":"uint8","name":"","type":"uint8"},{"internalType":"uint256","name":"","type":"uint256"},{"internalType":"uint256","name":"","type":"uint256"},{"internalType":"uint8","name":"","type":"uint8"},{"internalType":"bool","name":"","type":"bool"},{"internalType":"bool","name":"","type":"bool"}],"stateMutability":"view","type":"function"},
+    {"inputs":[],"name":"getViolatedTickets","outputs":[{"internalType":"string[]","name":"","type":"string[]"}],"stateMutability":"view","type":"function"},
+    {"inputs":[{"internalType":"string","name":"ticketId","type":"string"},{"internalType":"uint8","name":"status","type":"uint8"}],"name":"updateTicketStatus","outputs":[],"stateMutability":"nonpayable","type":"function"}
+  ],
+  "bytecode": "0x00"
+}
+
+
+
+
+
